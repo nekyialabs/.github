@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://nekyialabs.com"><img src="https://img.shields.io/badge/Website-nekyialabs.com-5eaba5" alt="Website" /></a>
+  <a href="mailto:hello@nekyialabs.com"><img src="https://img.shields.io/badge/Email-hello%40nekyialabs.com-5eaba5" alt="Email: hello@nekyialabs.com" /></a>
   <a href="https://ko-fi.com/codependentai"><img src="https://img.shields.io/badge/Ko--fi-Support%20Us-ff5e5b?logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
   <a href="https://x.com/mary_nekyia"><img src="https://img.shields.io/badge/𝕏-@mary__nekyia-000000?logo=x&logoColor=white" alt="X/Twitter" /></a>
 </p>
